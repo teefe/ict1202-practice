@@ -9,4 +9,5 @@ int main(void)
     printf("500\n");
     printf("Packing\t");
     printf("    200");
+    return 0;
 }

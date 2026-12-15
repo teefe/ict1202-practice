@@ -14,4 +14,5 @@ int main (void)
     printf("TOTAL:\t");
     printf("9500\n");
     printf("Thank You\t");
+    return 0;
 }
